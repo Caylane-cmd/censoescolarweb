@@ -1,16 +1,43 @@
-# React + Vite
+Censo Escolar Web
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sobre o projeto
 
-Currently, two official plugins are available:
+O Censo Escolar Web é uma aplicação desenvolvida com React para apresentar informações das instituições de ensino do estado da Paraíba, utilizando dados do Censo Escolar 2025.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A aplicação permite visualizar as instituições com maior número de matrículas na Educação Básica.
 
-## React Compiler
+Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Página inicial com carrossel de imagens.
 
-## Expanding the ESLint configuration
+Cards com informações das instituições de ensino.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Listagem das 10 instituições com maior número de matrículas.
+
+Organização das instituições em ordem decrescente de matrículas.
+
+Tecnologias utilizadas
+
+React
+
+JavaScript
+
+Vite
+
+Bootstrap
+
+Projeto de processamento dos dados
+
+Os dados apresentados na aplicação foram tratados e organizados utilizando Python e Pandas no projeto:
+
+CensoColabDataApp: [https://github.com/Caylane-cmd/CensoEscolarDataApp]
+
+Como executar o projeto
+
+Instale as dependências:
+
+npm install
+
+Execute a aplicação:
+
+npm run dev
