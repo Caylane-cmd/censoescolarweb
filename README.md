@@ -30,7 +30,7 @@ Projeto de processamento dos dados
 
 Os dados apresentados na aplicação foram tratados e organizados utilizando Python e Pandas no projeto:
 
-CensoColabDataApp: [https://github.com/Caylane-cmd/CensoEscolarDataApp]
+minhaappapi: https://github.com/Caylane-cmd/minhaappapi
 
 Como executar o projeto
 
